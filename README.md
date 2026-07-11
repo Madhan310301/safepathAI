@@ -59,7 +59,7 @@ no refresh needed.
 ## 🔩 Hardware Prototype
 
 <div align="center">
-<img src="./assets/hardware-animation.gif" width="85%" alt="SafePath AI — animated hardware prototype diagram" />
+<img src="./hardware-animation.gif" width="85%" alt="SafePath AI — animated hardware prototype diagram" />
 </div>
 
 The wearable puck packs everything onto a single small board:
@@ -153,7 +153,7 @@ align on approach before you put in the work.
 
 ## 👤 Author
 
-Built by **Maddy** — B.Tech CSE, BIHER, Chennai.
+Built by **Madhan** — B.Tech CSE, BIHER, Chennai.
 
 <div align="center">
 <sub>Made with 🩵 for safer school runs.</sub>
