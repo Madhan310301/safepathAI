@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hardware-animation.gif" width="100%" alt="SafePath AI — animated hardware prototype diagram" />
+<img src="./assets/banner.gif" width="100%" alt="SafePath AI — live tracking banner" />
 
 # 🛰️ SafePath AI
 
@@ -58,6 +58,10 @@ no refresh needed.
 
 ## 🔩 Hardware Prototype
 
+<div align="center">
+<img src="./assets/hardware-animation.gif" width="85%" alt="SafePath AI — animated hardware prototype diagram" />
+</div>
+
 The wearable puck packs everything onto a single small board:
 
 | Component | Role |
@@ -75,7 +79,9 @@ The wearable puck packs everything onto a single small board:
 > live 3D viewer (scripts/iframes are stripped for security), so this is a self-contained
 > looping GIF — it rotates, pulses, and flows on its own with no external hosting needed.
 > If you'd like a literal spinning 3D render instead, export a turntable GIF from your
-> Blender/3D-viewer scene and swap it in at `assets/hardware-animation.gif`.
+> Blender/3D-viewer scene and swap it in at `assets/hardware-animation.gif`. The top-of-page
+> banner (`assets/banner.gif`) is a separate live-tracking themed graphic, kept distinct
+> from this board diagram.
 
 ---
 
@@ -153,6 +159,10 @@ Issues and PRs are welcome. Please open an issue first for larger changes so we 
 align on approach before you put in the work.
 
 ---
+
+## 📄 License
+
+Add your chosen license here (e.g. MIT).
 
 ---
 
