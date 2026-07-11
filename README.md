@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.gif" width="100%" alt="SafePath AI — live tracking banner" />
+<img src="./banner.gif" width="100%" alt="SafePath AI — live tracking banner" />
 
 # 🛰️ SafePath AI
 
@@ -144,25 +144,10 @@ This build includes a **parent-only, temporary emergency audio window**:
   device visibly shows when an audio window is active — no silent listening
 - Fully demoable without any hardware connected
 
----
-
-## 📸 Screenshots
-
-<!-- Drop console screenshots here, e.g.: -->
-<!-- <img src="./assets/console-live-tracking.png" width="700" alt="Live tracking console" /> -->
-
----
-
 ## 🤝 Contributing
 
 Issues and PRs are welcome. Please open an issue first for larger changes so we can
 align on approach before you put in the work.
-
----
-
-## 📄 License
-
-Add your chosen license here (e.g. MIT).
 
 ---
 
